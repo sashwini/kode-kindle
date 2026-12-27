@@ -1,0 +1,32 @@
+Clean scaffold bc8fcaa1fe9f1e15b6435e4e78695b194d9a7dc7
+Python 3.13.2
+Source compilation passed
+ZIP import passed
+test_fee_at_threshold (test_scaffold.ScaffoldTests.test_fee_at_threshold) ... ok
+test_free_shipping_above_threshold (test_scaffold.ScaffoldTests.test_free_shipping_above_threshold) ... ok
+test_packages_import (test_scaffold.ScaffoldTests.test_packages_import) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.003s
+
+OK
+Working tree including reference tests
+test_coupon_normalisation_and_rounding (test_legacy_shop.LegacyShopTests.test_coupon_normalisation_and_rounding) ... ok
+test_empty_order (test_legacy_shop.LegacyShopTests.test_empty_order) ... ok
+test_failed_order_leaves_partial_reservation (test_legacy_shop.LegacyShopTests.test_failed_order_leaves_partial_reservation) ... ok
+test_fee_at_threshold (test_legacy_shop.LegacyShopTests.test_fee_at_threshold) ... ok
+test_fee_on_either_side (test_legacy_shop.LegacyShopTests.test_fee_on_either_side) ... ok
+test_invalid_quantity (test_legacy_shop.LegacyShopTests.test_invalid_quantity) ... ok
+test_multiple_lines_and_repeated_sku (test_legacy_shop.LegacyShopTests.test_multiple_lines_and_repeated_sku) ... ok
+test_shipping_uses_discounted_total (test_legacy_shop.LegacyShopTests.test_shipping_uses_discounted_total) ... ok
+test_fee_at_threshold (test_scaffold.ScaffoldTests.test_fee_at_threshold) ... ok
+test_free_shipping_above_threshold (test_scaffold.ScaffoldTests.test_free_shipping_above_threshold) ... ok
+test_packages_import (test_scaffold.ScaffoldTests.test_packages_import) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.006s
+
+OK
+Comparing fixture with Legacy Shop
+3cdd864980779dbbdc32a9aba7c776bece6991c6
+Fixture matches
