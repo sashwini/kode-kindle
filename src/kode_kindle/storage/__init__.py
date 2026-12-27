@@ -1,0 +1,1 @@
+"""Kode Kindle storage components."""

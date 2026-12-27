@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kode-kindle"
+version = "0.1.0"
+description = "Recover and verify legacy Python behaviours"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
